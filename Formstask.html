@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TGSRTC Bus pass</title>
+</head>
+<body>
+    <form action="./submited.html" autocomplete="off" autofocus>
+    
+    <center><h2>Telangana State Road Transport Corporation</h2></center>
+    <center><h3>General Bus Pass Application</h3></center>
+    <fieldset>
+    <legend><h4>Application Details</h4></legend>
+    
+        
+            
+            <label for="name"  >Name:</label>
+            <input type="text" id="name" u_name="name" maxlength="20" required>
+
+            <label for="fathername">Father's/Gaurdian's Name:</label>
+            <input type="text" id="fathername" required></br>
+
+
+            <label for="dob">Date of birth:</label>
+            <input type="date" id="dob" required>
+
+            <label for="gen">Gender</label>
+            <input type="radio" id="gen" name="ge">Male:
+            <input type="radio" id="gen" name="ge">Female:</br>
+
+
+            <label for="aadhar">Aadhaar No:</label>
+            <input type="tel" id="aadhar" required minlength="12" maxlength="12"><br>
+
+            <label for="whatsapp">WhatsApp No:</label>
+            <input type="tel" id="whatsapp" required maxlength="10" minlength="10" pattern="[0-9]+">
+
+            <label for="emailid">E-mail Id</label>
+            <input type="email" id="emailid" required pattern="[a-z]+[0-9]+@gmail.com" ><br>
+
+
+            <label for="photo">Photo</label>
+            <input type="file" id="photo" required>
+    
+    </fieldset >
+    <fieldset>
+        <legend><h4>Residential Address Details</h4></legend>
+        
+            <label for="area">Applicant's Address:</label>
+            <textarea name="area" id="area"></textarea>
+
+            <label for="dis">District</label>
+            <select id="dis" name="dis" required >
+                <option value="--select--">--select--</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Bhadradri Kothagudam">Bhadradri Kothagudam</option>
+                <option value="Karimnagar">Karimnagar</option>
+                <option value="Mahubabad">Mahubabad</option>
+            </select>
+            <br>
+            <label for="man">Mandal:</label>
+            <select name="man" id="man" required>
+                <option value="--select--">--select--</option>
+                <option value="Amberpet">Amberpet</option>
+                <option value="	Secunderabad">	Secunderabad</option>
+                <option value="Himayathnagar">Himayathnagar</option>
+                <option value="Ameerpet">Ameerpet</option>
+            </select>
+
+            <label for="vill">Village:</label>
+            <select name="vill" id="vill" required>
+                <option value="--select--">--select--</option>
+                <option value="Pochampally">Pochampally</option>
+                <option value="Cheriyal ">Cheriyal </option>
+                <option value="Jangaon">Jangaon</option>
+            </select><br>
+
+            <label for="pin">Pincode:</label>
+            <input type="tel" id="pin" required maxlength="6" pattern="[0-9]+">
+        
+    </fieldset>
+    <fieldset>
+    <legend><h4>Pass type Details</h4></legend>
+    
+        <label for="city">City</label>
+        <select name="city" id="city">
+            <option value="--select--">--select--</option>
+                <option value="Amberpet">Amberpet</option>
+                <option value="	Secunderabad">	Secunderabad</option>
+                <option value="Himayathnagar">Himayathnagar</option>
+                <option value="Ameerpet">Ameerpet</option>
+            
+
+        </select><br>
+        <label for="pass">Pass Type:</label>
+        <select name="pass" id="pass">
+            <option value="--select--">--select--</option>
+            <option value="Greater Pass">Greater Pass</option>
+            <option value="Ordinary Pass">Ordinary Pass</option>
+            <option value="Metro Pass">Metro Pass</option>
+        </select>
+    
+    </fieldset>
+
+    <fieldset>
+        <legend><h4>Mode of Payment & Pass Collection</h4></legend>
+
+        <label for="payment">Payment Mode:</label>
+        <select name="payment" id="payment">
+            <option value="select payment Mode">select payment Mode</option>
+            <option value="Payment at counter">Payment at counter</option>
+        </select><br>
+
+        <label for="pass">Pass Delivery Mode:</label>
+        <select name="pass" id="pass">
+            <option value="select Pass Delivery Mode">select Pass Delivery Mode</option>
+            <option value="At Counter">At Counter</option>
+            
+        </select><br>
+
+        <label for="center">Center at which you want to collect pass:</label>
+        <select name="center" id="center">
+            <option value="--select--">--select--</option>
+            <option value="Amberpet">Amberpet</option>
+                <option value="	Secunderabad">	Secunderabad</option>
+                <option value="Himayathnagar">Himayathnagar</option>
+                <option value="Ameerpet">Ameerpet</option>
+                <option value="Amberpet">Amberpet</option>
+                <option value="	Secunderabad">	Secunderabad</option>
+                <option value="Himayathnagar">Himayathnagar</option>
+                <option value="Ameerpet">Ameerpet</option>
+                 
+                <option value="Pochampally">Pochampally</option>
+                <option value="Cheriyal ">Cheriyal </option>
+                <option value="Jangaon">Jangaon</option>
+        </select>
+    </fieldset>
+    <!-- <form action="./submited.html"> -->
+    <center><input type="submit" value="Register"></center>
+    </form>
+</body>
+</html>
